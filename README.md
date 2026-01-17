@@ -60,7 +60,7 @@ kalshi_causality/
 - Output: top 100 pairs per window by p-value
 
 ### 3. LLM Evaluation
-- GPT-4o-mini evaluates each pair for:
+- GPT-5-mini evaluates each pair for:
   - `has_mechanism`: Is there a real causal mechanism?
   - `strength`: high/medium/low/none
   - `sign`: positive (same direction) or negative (opposite)
